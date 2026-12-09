@@ -6,7 +6,7 @@
  // Sound Engine + Facebook Return + Result Screen
  // ============================================================
 
-const FACEBOOK_POST_URL = "https://www.facebook.com/photo/?fbid=122129611101435742&set=a.122102731923435742";
+const FACEBOOK_POST_URL = "https://www.facebook.com/photo?fbid=122130090243435742&set=a.122102731923435742";
 
 
 // ============================================================
@@ -40,8 +40,6 @@ function playSound(soundName) {
 // explanation এবং example আলাদা রাখা হয়েছে
 // answer index: 0=A, 1=B, 2=C, 3=D
 // ============================================================
-
-
 
 
 const quizData = [
@@ -166,8 +164,6 @@ const quizData = [
     example: "৪০০ টাকার ১৫% = ৬০ টাকা"
   }
 ];
-
-
 
 
 // ============================================================
