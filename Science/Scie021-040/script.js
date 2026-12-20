@@ -6,7 +6,7 @@
  // Sound Engine + Facebook Return + Result Screen
  // ============================================================
 
-const FACEBOOK_POST_URL = "https://www.facebook.com/photo?fbid=122130828279435742&set=a.122102731923435742";
+const FACEBOOK_POST_URL = "https://www.facebook.com/photo/?fbid=122131719903435742&set=a.122102731923435742";
 
 
 // ============================================================
@@ -43,267 +43,266 @@ function playSound(soundName) {
 
 
 
-
 const quizData = [
   {
     id: "SCI021",
-    question: "What is the smallest structural and functional unit of a living organism?",
+    question: "জীবের ক্ষুদ্রতম গঠনগত ও কার্যগত একক কী?",
     options: [
-      "Tissue",
-      "Organ",
-      "Cell",
-      "Organ system"
+      "টিস্যু",
+      "অঙ্গ",
+      "কোষ",
+      "অঙ্গতন্ত্র"
     ],
     answer: 2,
     explanation: "কোষ হলো জীবের ক্ষুদ্রতম গঠনগত ও কার্যগত একক। জীবদেহের বিভিন্ন গুরুত্বপূর্ণ কাজ কোষের মাধ্যমে সম্পন্ন হয়।",
-    example: "The human body is made up of trillions of cells."
+    example: "মানুষের শরীর অসংখ্য কোষ দিয়ে গঠিত।"
   },
   {
     id: "SCI022",
-    question: "Which part of a cell is known as its control centre?",
+    question: "কোষের নিয়ন্ত্রণকেন্দ্র হিসেবে কোন অংশকে ধরা হয়?",
     options: [
-      "Nucleus",
-      "Cell membrane",
-      "Cytoplasm",
-      "Vacuole"
+      "নিউক্লিয়াস বা কোষকেন্দ্র",
+      "কোষঝিল্লি",
+      "সাইটোপ্লাজম",
+      "গহ্বর"
     ],
     answer: 0,
     explanation: "নিউক্লিয়াস বা কোষকেন্দ্রকে কোষের নিয়ন্ত্রণকেন্দ্র বলা হয়। এটি কোষের বিভিন্ন কার্যক্রম নিয়ন্ত্রণ করে এবং বংশগত উপাদান ধারণ করে।",
-    example: "The nucleus controls many activities of a cell."
+    example: "নিউক্লিয়াস কোষের বিভিন্ন কাজ নিয়ন্ত্রণ করে।"
   },
   {
     id: "SCI023",
-    question: "Which special organelle helps plant cells prepare food?",
+    question: "উদ্ভিদকোষে কোন বিশেষ অঙ্গাণু খাদ্য তৈরিতে সাহায্য করে?",
     options: [
-      "Mitochondrion",
-      "Ribosome",
-      "Nucleus",
-      "Chloroplast"
+      "মাইটোকন্ড্রিয়া",
+      "রাইবোসোম",
+      "নিউক্লিয়াস",
+      "ক্লোরোপ্লাস্ট"
     ],
     answer: 3,
     explanation: "ক্লোরোপ্লাস্ট উদ্ভিদকোষের একটি বিশেষ অঙ্গাণু। এতে ক্লোরোফিল থাকে, যা সূর্যের আলো শোষণ করে সালোকসংশ্লেষণে সাহায্য করে।",
-    example: "Chloroplasts help green plants make their own food."
+    example: "ক্লোরোপ্লাস্টের সাহায্যে সবুজ উদ্ভিদ নিজের খাদ্য তৈরি করে।"
   },
   {
     id: "SCI024",
-    question: "What is photosynthesis?",
+    question: "সালোকসংশ্লেষণ কী?",
     options: [
-      "The process of absorbing water from soil",
-      "The process by which green plants make food using light energy",
-      "The process of releasing carbon dioxide only",
-      "The process of absorbing minerals from soil"
+      "মাটি থেকে পানি শোষণের প্রক্রিয়া",
+      "আলোকশক্তি ব্যবহার করে সবুজ উদ্ভিদের খাদ্য তৈরির প্রক্রিয়া",
+      "শুধু কার্বন ডাই-অক্সাইড ত্যাগের প্রক্রিয়া",
+      "মাটি থেকে খনিজ লবণ শোষণের প্রক্রিয়া"
     ],
     answer: 1,
     explanation: "সালোকসংশ্লেষণ হলো এমন একটি প্রক্রিয়া, যার মাধ্যমে সবুজ উদ্ভিদ সূর্যালোকের শক্তি ব্যবহার করে পানি ও কার্বন ডাই-অক্সাইড থেকে খাদ্য তৈরি করে। এ প্রক্রিয়ায় সাধারণত অক্সিজেন নির্গত হয়।",
-    example: "Green plants use sunlight to make food through photosynthesis."
+    example: "সবুজ উদ্ভিদ সূর্যের আলো ব্যবহার করে সালোকসংশ্লেষণের মাধ্যমে খাদ্য তৈরি করে।"
   },
   {
     id: "SCI025",
-    question: "Which two main raw materials are needed for photosynthesis?",
+    question: "সালোকসংশ্লেষণের জন্য উদ্ভিদের কোন দুটি প্রধান উপাদান প্রয়োজন?",
     options: [
-      "Oxygen and nitrogen",
-      "Glucose and oxygen",
-      "Water and carbon dioxide",
-      "Nitrogen and hydrogen"
+      "অক্সিজেন ও নাইট্রোজেন",
+      "গ্লুকোজ ও অক্সিজেন",
+      "পানি ও কার্বন ডাই-অক্সাইড",
+      "নাইট্রোজেন ও হাইড্রোজেন"
     ],
     answer: 2,
     explanation: "সালোকসংশ্লেষণের প্রধান দুটি কাঁচামাল হলো পানি ও কার্বন ডাই-অক্সাইড। উদ্ভিদ পানি শিকড়ের মাধ্যমে এবং কার্বন ডাই-অক্সাইড পাতার মাধ্যমে গ্রহণ করে।",
-    example: "Plants take in water and carbon dioxide to make food."
+    example: "উদ্ভিদ পানি ও কার্বন ডাই-অক্সাইড ব্যবহার করে খাদ্য তৈরি করে।"
   },
   {
     id: "SCI026",
-    question: "Which gas do plants use during photosynthesis?",
+    question: "উদ্ভিদ সালোকসংশ্লেষণের সময় কোন গ্যাস ব্যবহার করে?",
     options: [
-      "Carbon dioxide",
-      "Oxygen",
-      "Nitrogen",
-      "Hydrogen"
+      "কার্বন ডাই-অক্সাইড",
+      "অক্সিজেন",
+      "নাইট্রোজেন",
+      "হাইড্রোজেন"
     ],
     answer: 0,
     explanation: "সালোকসংশ্লেষণের সময় উদ্ভিদ বায়ুমণ্ডল থেকে কার্বন ডাই-অক্সাইড গ্রহণ করে। এটি খাদ্য তৈরির অন্যতম প্রধান কাঁচামাল।",
-    example: "Plants absorb carbon dioxide from the air during photosynthesis."
+    example: "উদ্ভিদ পাতার মাধ্যমে বাতাস থেকে কার্বন ডাই-অক্সাইড গ্রহণ করে।"
   },
   {
     id: "SCI027",
-    question: "Which gas is generally released by plants during photosynthesis?",
+    question: "সালোকসংশ্লেষণের ফলে উদ্ভিদ সাধারণত কোন গ্যাস ছেড়ে দেয়?",
     options: [
-      "Nitrogen",
-      "Oxygen",
-      "Carbon dioxide",
-      "Hydrogen"
+      "নাইট্রোজেন",
+      "অক্সিজেন",
+      "কার্বন ডাই-অক্সাইড",
+      "হাইড্রোজেন"
     ],
     answer: 1,
     explanation: "সালোকসংশ্লেষণের সময় উদ্ভিদ সাধারণত অক্সিজেন নির্গত করে। এই অক্সিজেন পরিবেশের বায়ুতে মিশে যায়।",
-    example: "Green plants release oxygen during photosynthesis."
+    example: "সবুজ উদ্ভিদ সালোকসংশ্লেষণের সময় অক্সিজেন ত্যাগ করে।"
   },
   {
     id: "SCI028",
-    question: "Where does digestion begin in the human body?",
+    question: "মানুষের হজম প্রক্রিয়া কোথা থেকে শুরু হয়?",
     options: [
-      "Stomach",
-      "Small intestine",
-      "Oesophagus",
-      "Mouth"
+      "পাকস্থলী",
+      "ক্ষুদ্রান্ত্র",
+      "খাদ্যনালি",
+      "মুখ"
     ],
     answer: 3,
     explanation: "মানুষের হজম প্রক্রিয়া মুখ থেকে শুরু হয়। দাঁত খাবারকে ছোট করে এবং লালারসের এনজাইম শর্করা জাতীয় খাদ্যের হজম শুরু করে।",
-    example: "Digestion begins in the mouth when we chew food."
+    example: "আমরা খাবার চিবানোর সময় মুখেই হজম প্রক্রিয়া শুরু হয়।"
   },
   {
     id: "SCI029",
-    question: "What is the main role of the stomach in human digestion?",
+    question: "মানুষের শরীরে খাদ্য হজমে পাকস্থলীর প্রধান ভূমিকা কী?",
     options: [
-      "To store and mix food with gastric juice",
-      "To absorb most nutrients",
-      "To produce bile",
-      "To absorb oxygen"
+      "খাদ্য জমা রাখা এবং পাকস্থলীর রসের সঙ্গে মেশানো",
+      "অধিকাংশ পুষ্টি উপাদান শোষণ করা",
+      "পিত্তরস তৈরি করা",
+      "অক্সিজেন শোষণ করা"
     ],
     answer: 0,
     explanation: "পাকস্থলী সাময়িকভাবে খাদ্য জমা রাখে এবং পেশির সংকোচনের মাধ্যমে খাদ্যকে পাকস্থলীর রসের সঙ্গে মিশিয়ে দেয়। পাকস্থলীর রস বিশেষ করে প্রোটিনের হজমে সাহায্য করে।",
-    example: "The stomach mixes food with gastric juice during digestion."
+    example: "পাকস্থলী খাদ্যকে পাকস্থলীর রসের সঙ্গে মিশিয়ে হজমে সাহায্য করে।"
   },
   {
     id: "SCI030",
-    question: "Which component of blood is mainly responsible for transporting oxygen?",
+    question: "মানুষের শরীরে অক্সিজেন পরিবহনে রক্তের কোন উপাদান গুরুত্বপূর্ণ?",
     options: [
-      "Platelets",
-      "White blood cells",
-      "Red blood cells",
-      "Plasma"
+      "অণুচক্রিকা",
+      "শ্বেত রক্তকণিকা",
+      "লোহিত রক্তকণিকা",
+      "রক্তরস"
     ],
     answer: 2,
     explanation: "লোহিত রক্তকণিকায় হিমোগ্লোবিন নামক প্রোটিন থাকে। এটি ফুসফুস থেকে অক্সিজেন গ্রহণ করে শরীরের বিভিন্ন অংশে পৌঁছে দেয়।",
-    example: "Red blood cells carry oxygen from the lungs to body tissues."
+    example: "লোহিত রক্তকণিকা ফুসফুস থেকে শরীরের বিভিন্ন স্থানে অক্সিজেন বহন করে।"
   },
   {
     id: "SCI031",
-    question: "What is the main liquid component of human blood called?",
+    question: "মানুষের রক্তের প্রধান তরল অংশকে কী বলা হয়?",
     options: [
-      "Haemoglobin",
-      "Plasma",
-      "Platelets",
-      "White blood cells"
+      "হিমোগ্লোবিন",
+      "প্লাজমা বা রক্তরস",
+      "অণুচক্রিকা",
+      "শ্বেত রক্তকণিকা"
     ],
     answer: 1,
-    explanation: "রক্তের প্রধান তরল অংশকে প্লাজমা বলা হয়। এটি রক্তকণিকা ছাড়াও পুষ্টি উপাদান, হরমোন ও বর্জ্য পদার্থ পরিবহনে সাহায্য করে।",
-    example: "Plasma transports nutrients and other substances throughout the body."
+    explanation: "রক্তের প্রধান তরল অংশকে প্লাজমা বা রক্তরস বলা হয়। এটি রক্তকণিকা ছাড়াও পুষ্টি উপাদান, হরমোন ও বর্জ্য পদার্থ পরিবহনে সাহায্য করে।",
+    example: "রক্তরস শরীরের বিভিন্ন স্থানে পুষ্টি উপাদান বহন করে।"
   },
   {
     id: "SCI032",
-    question: "Which blood cells play a special role in protecting the body against diseases?",
+    question: "শরীরের রোগ প্রতিরোধে কোন রক্তকণিকা বিশেষ ভূমিকা পালন করে?",
     options: [
-      "Red blood cells",
-      "Platelets",
-      "Plasma cells only",
-      "White blood cells"
+      "লোহিত রক্তকণিকা",
+      "অণুচক্রিকা",
+      "রক্তরস",
+      "শ্বেত রক্তকণিকা"
     ],
     answer: 3,
     explanation: "শ্বেত রক্তকণিকা শরীরের রোগ প্রতিরোধ ব্যবস্থার গুরুত্বপূর্ণ অংশ। এগুলো জীবাণু ও ক্ষতিকর পদার্থের বিরুদ্ধে প্রতিরোধ গড়ে তুলতে সাহায্য করে।",
-    example: "White blood cells help the body fight infections."
+    example: "শ্বেত রক্তকণিকা শরীরকে বিভিন্ন জীবাণুর আক্রমণ থেকে রক্ষা করতে সাহায্য করে।"
   },
   {
     id: "SCI033",
-    question: "Which blood component helps in blood clotting?",
+    question: "রক্ত জমাট বাঁধতে কোন রক্তীয় উপাদান সাহায্য করে?",
     options: [
-      "Platelets",
-      "Red blood cells",
-      "Plasma only",
-      "White blood cells"
+      "অণুচক্রিকা",
+      "লোহিত রক্তকণিকা",
+      "রক্তরস",
+      "শ্বেত রক্তকণিকা"
     ],
     answer: 0,
     explanation: "অণুচক্রিকা বা প্লেটলেট রক্ত জমাট বাঁধতে সাহায্য করে। আঘাত লাগলে এগুলো রক্তপাত বন্ধ করার প্রক্রিয়ায় গুরুত্বপূর্ণ ভূমিকা পালন করে।",
-    example: "Platelets help form clots when a blood vessel is injured."
+    example: "কেটে গেলে অণুচক্রিকা রক্ত জমাট বাঁধতে সাহায্য করে।"
   },
   {
     id: "SCI034",
-    question: "What is the process of producing energy from food in the human body called?",
+    question: "মানুষের শরীরে খাদ্য থেকে শক্তি উৎপাদনের প্রক্রিয়াকে কী বলা হয়?",
     options: [
-      "Digestion",
-      "Respiration",
-      "Excretion",
-      "Circulation"
+      "পরিপাক",
+      "শ্বসন",
+      "রেচন",
+      "রক্ত সঞ্চালন"
     ],
     answer: 1,
     explanation: "শ্বসন হলো এমন একটি জৈব প্রক্রিয়া, যার মাধ্যমে কোষ খাদ্য অণু ভেঙে ব্যবহারযোগ্য শক্তি উৎপন্ন করে। কোষীয় শ্বসনের মাধ্যমে দেহের বিভিন্ন কাজের জন্য শক্তি পাওয়া যায়।",
-    example: "Cells release energy from glucose through cellular respiration."
+    example: "কোষীয় শ্বসনের মাধ্যমে কোষ গ্লুকোজ থেকে শক্তি পায়।"
   },
   {
     id: "SCI035",
-    question: "Which is the main organ of the human respiratory system?",
+    question: "মানুষের শ্বাসতন্ত্রের প্রধান অঙ্গ কোনটি?",
     options: [
-      "Heart",
-      "Kidney",
-      "Lungs",
-      "Liver"
+      "হৃৎপিণ্ড",
+      "বৃক্ক বা কিডনি",
+      "ফুসফুস",
+      "যকৃৎ বা লিভার"
     ],
     answer: 2,
     explanation: "ফুসফুস মানুষের শ্বাসতন্ত্রের প্রধান অঙ্গ। এর মাধ্যমে শরীর অক্সিজেন গ্রহণ করে এবং কার্বন ডাই-অক্সাইড ত্যাগ করে।",
-    example: "The lungs help us take in oxygen and remove carbon dioxide."
+    example: "ফুসফুসের সাহায্যে আমরা বাতাস থেকে অক্সিজেন গ্রহণ করি।"
   },
   {
     id: "SCI036",
-    question: "Where does the exchange of oxygen and carbon dioxide take place in the lungs?",
+    question: "ফুসফুসে অক্সিজেন ও কার্বন ডাই-অক্সাইডের বিনিময় কোথায় ঘটে?",
     options: [
-      "Trachea",
-      "Bronchi",
-      "Diaphragm",
-      "Alveoli"
+      "শ্বাসনালি",
+      "ব্রঙ্কাস বা শ্বাসনালির শাখা",
+      "ডায়াফ্রাম বা মধ্যচ্ছদা",
+      "অ্যালভিওলাই বা বায়ুথলি"
     ],
     answer: 3,
     explanation: "ফুসফুসের অ্যালভিওলাই বা বায়ুথলিতে অক্সিজেন ও কার্বন ডাই-অক্সাইডের বিনিময় ঘটে। অ্যালভিওলাইয়ের পাতলা দেয়াল দিয়ে গ্যাসগুলো রক্তের সঙ্গে আদান-প্রদান করে।",
-    example: "Oxygen enters the blood through the alveoli."
+    example: "ফুসফুসের বায়ুথলির মাধ্যমে অক্সিজেন রক্তে প্রবেশ করে।"
   },
   {
     id: "SCI037",
-    question: "What is the framework of bones in the human body called?",
+    question: "মানুষের শরীরের হাড়ের কাঠামোকে কী বলা হয়?",
     options: [
-      "Skeleton",
-      "Muscular system",
-      "Nervous system",
-      "Circulatory system"
+      "কঙ্কালতন্ত্র",
+      "পেশিতন্ত্র",
+      "স্নায়ুতন্ত্র",
+      "রক্ত সঞ্চালনতন্ত্র"
     ],
     answer: 0,
-    explanation: "মানুষের শরীরের হাড়ের কাঠামোকে কঙ্কাল বা Skeleton বলা হয়। এটি শরীরকে আকৃতি ও সমর্থন দেয় এবং গুরুত্বপূর্ণ অঙ্গগুলোকে সুরক্ষা দেয়।",
-    example: "The skeleton supports the body and protects internal organs."
+    explanation: "মানুষের শরীরের হাড়ের কাঠামোকে কঙ্কাল বা কঙ্কালতন্ত্র বলা হয়। এটি শরীরকে আকৃতি ও সমর্থন দেয় এবং গুরুত্বপূর্ণ অঙ্গগুলোকে সুরক্ষা দেয়।",
+    example: "কঙ্কাল আমাদের শরীরকে সোজা রাখতে এবং অভ্যন্তরীণ অঙ্গ রক্ষা করতে সাহায্য করে।"
   },
   {
     id: "SCI038",
-    question: "The human brain is the main organ of which body system?",
+    question: "মানুষের মস্তিষ্ক কোন অঙ্গতন্ত্রের প্রধান অঙ্গ?",
     options: [
-      "Digestive system",
-      "Nervous system",
-      "Respiratory system",
-      "Circulatory system"
+      "পরিপাকতন্ত্র",
+      "স্নায়ুতন্ত্র",
+      "শ্বাসতন্ত্র",
+      "রক্ত সঞ্চালনতন্ত্র"
     ],
     answer: 1,
     explanation: "মস্তিষ্ক স্নায়ুতন্ত্রের প্রধান অঙ্গ। এটি শরীরের বিভিন্ন কাজ নিয়ন্ত্রণ ও সমন্বয় করে এবং তথ্য গ্রহণ ও প্রক্রিয়াকরণ করে।",
-    example: "The brain controls and coordinates many activities of the body."
+    example: "মস্তিষ্ক আমাদের চিন্তা করতে, মনে রাখতে ও শরীরের কাজ নিয়ন্ত্রণ করতে সাহায্য করে।"
   },
   {
     id: "SCI039",
-    question: "Which part of a plant generally receives sunlight for photosynthesis?",
+    question: "উদ্ভিদের কোন অংশ সাধারণত সূর্যের আলো গ্রহণ করে?",
     options: [
-      "Root",
-      "Flower",
-      "Stem only",
-      "Leaves"
+      "মূল",
+      "ফুল",
+      "শুধু কাণ্ড",
+      "পাতা"
     ],
     answer: 3,
     explanation: "উদ্ভিদের পাতা সাধারণত সূর্যের আলো গ্রহণ করে সালোকসংশ্লেষণ সম্পন্ন করে। পাতায় থাকা ক্লোরোফিল আলোকশক্তি শোষণ করে।",
-    example: "Leaves absorb sunlight to help the plant make food."
+    example: "উদ্ভিদের পাতা সূর্যের আলো গ্রহণ করে খাদ্য তৈরিতে সাহায্য করে।"
   },
   {
     id: "SCI040",
-    question: "What is the process of a new plant developing from a seed called?",
+    question: "বীজ থেকে নতুন উদ্ভিদ তৈরি হওয়ার প্রক্রিয়াকে কী বলা হয়?",
     options: [
-      "Pollination",
-      "Fertilization",
-      "Germination",
-      "Transpiration"
+      "পরাগায়ন",
+      "নিষেক",
+      "অঙ্কুরোদ্গম",
+      "প্রস্বেদন"
     ],
     answer: 2,
-    explanation: "বীজ থেকে নতুন উদ্ভিদের চারা বের হওয়ার প্রক্রিয়াকে অঙ্কুরোদ্গম বা Germination বলা হয়। উপযুক্ত পানি, অক্সিজেন ও তাপমাত্রা পেলে বীজের অঙ্কুরোদ্গম শুরু হয়।",
-    example: "A seed begins to germinate when it gets suitable conditions."
+    explanation: "বীজ থেকে নতুন উদ্ভিদের চারা বের হওয়ার প্রক্রিয়াকে অঙ্কুরোদ্গম বলা হয়। উপযুক্ত পানি, অক্সিজেন ও তাপমাত্রা পেলে বীজের অঙ্কুরোদ্গম শুরু হয়।",
+    example: "উপযুক্ত পানি, বাতাস ও তাপমাত্রা পেলে বীজ থেকে চারা গজায়।"
   }
 ];
 
